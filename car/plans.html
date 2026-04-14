@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Carz Insurance | Compare & Buy Vehicle Insurance Plans</title>
+    <meta name="description"
+        content="Compare and buy the best car and bike insurance plans from Pakistan's top insurance companies. Get comprehensive coverage at competitive prices with Safe Carz Insurance Limited.">
+    <meta name="author" content="Safe Carz Insurance Limited">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="plans.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="home.html">
+                    <div class="logo-box">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+                    <div>
+                        <div class="fw-bold brand-title">Safe Carz</div>
+                        <div class="brand-subtitle">Insurance Solutions</div>
+                    </div>
+                </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbar Nav">
+                <i class="bi bi-list fs-4"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom active" href="plans.html">Insurance Plans</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href=company.html>By Company</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="vehicle.html">By Vehicle Type</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+                    <a href="tel:+911234567890"
+                        class="d-none d-md-flex align-items-center gap-2 text-decoration-none text-muted-custom small">
+                        <i class="bi bi-telephone"></i>
+                        <span>+92 123 456 7890</span>
+                    </a>
+                    <button class="btn btn-amber btn-sm fw-semibold">Get Quote</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-5 py-md-6 bg-light">
+        <div class="container py-4">
+
+            <!-- Header -->
+            <div class="text-center mb-5">
+                <h1 class="font-serif display-5 fw-bold mb-3">Find Your Perfect Coverage</h1>
+                <p class="text-secondary mx-auto" style="max-width: 600px;">Browse and compare insurance plans from top
+                    providers. Filter by company or vehicle type to find your perfect match.</p>
+            </div>
+            
+
+            <!-- Filters -->
+
+<div class="container py-5">
+    <div class="filter-card mb-4">
+        
+        <!-- Company Filters - Primary -->
+        <div class="mb-4">
+            <h3 class="fs-6 fw-medium text-dark mb-3">Filter by Company</h3>
+            <div class="d-flex flex-wrap gap-2" id="companyFilters">
+                <button class="btn-filter active-primary">
+                    <i class="bi bi-building"></i>
+                    All Companies
+                </button>
+                <button class="btn-filter">Zurich Insurance</button>
+                <button class="btn-filter">Allianz</button>
+                <button class="btn-filter">AXA Insurance</button>
+                <button class="btn-filter">HDFC ERGO</button>
+                <button class="btn-filter">Bajaj Allianz</button>
+            </div>
+        </div>
+
+        <!-- Vehicle Filters - Secondary -->
+        <div>
+            <h3 class="fs-6 fw-medium text-dark mb-3">Filter by Vehicle Type</h3>
+            <div class="d-flex flex-wrap gap-2" id="vehicleFilters">
+                <button class="btn-filter active-secondary">
+                    <i class="bi bi-circle-fill small"></i>
+                    All Vehicles
+                </button>
+                <button class="btn-filter">
+                    <i class="bi bi-car-front"></i>
+                    Four Wheelers
+                </button>
+                <button class="btn-filter">
+                    <i class="bi bi-bicycle"></i>
+                    Two Wheelers
+                </button>
+            </div>
+        </div>
+        
+    </div>
+</div>            <!-- Results Count -->
+            <p class="text-muted mb-3">
+                Showing <strong id="planCount">15</strong> plans
+            </p>
+
+            <div class="row g-4">
+
+                <!--Plan 1-->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Zurich Insurance</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Comprehensive Shield</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Complete protection for your car with
+                                extensive coverage including theft, natural disasters, and third-party liability.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Own Damage Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Personal Accident Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    24/7 Roadside Assistance
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR15 Lakhs</span></div>
+
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR12,500<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Plan 2 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Zurich Insurance</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Basic Protect</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Essential coverage for your vehicle at
+                                an affordable price.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Personal Accident Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Legal Liability
+                                </li>
+                            </ul>
+
+                        </div>
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR7.5 Lakhs</span></div>
+
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR5,500<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Zurich Insurance</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-bicycle"></i>
+                                    <span>Two Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Rider Premium</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Premium two-wheeler insurance with
+                                maximum benefits.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Own Damage Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Pillion Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Accessories Cover
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR5 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR3,200<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 1 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Allianz</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Gold Protection</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Premium car insurance with zero
+                                depreciation and enhanced coverage.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Zero Depreciation
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Engine Protection
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Key Replacement
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    NCB Protection
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR25 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR18,500<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 2 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Allianz</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Standard Cover</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Reliable coverage for everyday driving
+                                needs.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Own Damage Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Fire & Theft
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR10 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR8,900<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Allianz</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-bicycle"></i>
+                                    <span>Two Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Bike Shield</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Comprehensive two-wheeler protection
+                                for peace of mind.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Own Damage Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Personal Accident
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR3 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR2,100<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Plan 1 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">AXA Insurance</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Ultimate Drive</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">The ultimate car insurance experience
+                                with premium add-ons.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Comprehensive Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Consumables Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Return to Invoice
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Tyre Protection
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR30 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR22,000<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 2 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">AXA Insurance</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Essential Care</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Smart coverage for the budget-conscious
+                                driver.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Personal Accident Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Legal Support
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i></i></span>
+
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR5 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR4,800<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">AXA Insurance</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-bicycle"></i>
+                                    <span>Two Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Scooter Safe</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Tailored protection for scooters and
+                                mopeds.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Own Damage Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Accessories Cover
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR2 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR1,800<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Plan 1 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">HDFC ERGO</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Optima Secure</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2"> Optimal balance of coverage and
+                                affordability.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Own Damage Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Roadside Assistance
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Cashless Repairs
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR12 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR11,500<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 2 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">HDFC ERGO</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-bicycle"></i>
+                                    <span>Two Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Lite Protect</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Lightweight coverage for daily
+                                commuters.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Personal Accident Cover
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR1.5 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR1,200<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">HDFC ERGO</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-bicycle"></i>
+                                    <span>Two Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Premium Rider</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Enhanced protection for motorcycle
+                                enthusiasts.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Comprehensive Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Helmet Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    EMI Protection
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Zero Depreciation
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR7 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR4,500<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Bajaj Allianz</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Mega Cover</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Mega protection with maximum coverage
+                                limits.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Comprehensive Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Engine Protect
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Windshield Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    NCB Protect
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR20 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR15,800<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Bajaj Allianz</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>Four Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Value Pack</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Great value insurance with essential
+                                benefits</p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Own Damage Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Personal Accident
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR8 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR7,200<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-fade-in">
+                    <div class="plan-card d-flex flex-column h-100">
+                        <div class="p-4 pb-0">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <span class="badge-company">Bajaj Allianz</span>
+                                <div class="badge-vehicle">
+                                    <i class="bi bi-bicycle"></i>
+                                    <span>Two Wheeler</span>
+                                </div>
+                            </div>
+                            <h5 class="font-serif fw-bold mb-2">Swift Cover</h5>
+                            <p class="text-muted-custom small mb-3 line-clamp-2">Quick and comprehensive bike insurance
+                            </p>
+                            <ul class="list-unstyled mb-3">
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Own Damage Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Third Party Liability
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Pillion Cover
+                                </li>
+                                <li class="check-item">
+                                    <span class="check-icon-bg"><i class="bi bi-check"></i></span>
+                                    Quick Claims
+                                </li>
+                            </ul>
+
+
+                        </div>
+
+                        <div class="mt-auto p-4 pt-0">
+                            <div class="small text-muted-custom mb-2">Coverage: <span class="fw-medium text-dark">Up to
+                                    PKR4 Lakhs</span></div>
+                            <div class="border-top-custom d-flex justify-content-between align-items-end">
+                                <div>
+                                    <p class="small text-muted-custom mb-0">Starting from</p>
+                                    <p class="font-serif fs-3 fw-bold text-primary mb-0">PKR2,800<span
+                                            class="fs-6 fw-normal text-muted-custom">/year</span></p>
+                                </div>
+                                <button class="btn-view-details">
+                                    View Details <i class="bi bi-arrow-right small"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- BRAND COLUMN -->
+                <div class="col-lg-4 col-md-6 text-center-mobile">
+                    <div class="d-flex align-items-center gap-3 mb-3 justify-content-center justify-content-lg-start">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="home.html">
+                    <div class="logo-box">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+                    <div>
+                        <div class="fw-bold footer-brand-title">Safe Carz</div>
+                        <div class="footer-brand-subtitle">Insurance Solutions</div>
+                    </div>
+                </a>
+                        </div>
+
+                    <p class="footer-desc">
+                        Your trusted partner for comprehensive vehicle insurance solutions since 2005. We ensure your
+                        journey stays protected with premium coverage options and 24/7 support.
+                    </p>
+
+                    <!-- Social Icons -->
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="col-6 col-lg-2 col-md-6">
+                    <h5 class="footer-title font-serif">Quick Links</h5>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="plans.html">Insurance Plans</a></li>
+                        <li><a href="company.html">Companies</a></li>
+                        <li><a href="vehicle.html">Vehicle Types</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- PARTNERS -->
+                <div class="col-6 col-lg-3 col-md-6">
+                    <h5 class="footer-title font-serif">Our Partners</h5>
+                    <ul>
+                        <li><a href="company-zurich.html">Zurich Insurance</a></li>
+                        <li><a href="company-allianz.html">Allianz Global</a></li>
+                        <li><a href="company-axa.html">AXA Insurance</a></li>
+                        <li><a href="company-hdfc.html">HDFC ERGO</a></li>
+                        <li><a href="company-bajaj.html">Bajaj Allianz</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT INFO -->
+                <div class="col-lg-3 col-md-6 contact-info">
+                    <h5 class="footer-title font-serif">Contact Us</h5>
+                    <p><i class="bi bi-geo-alt-fill"></i> 123 Insurance Avenue, Business District, Mumbai - 400001</p>
+                    <p><i class="bi bi-telephone-fill"></i> <a href="tel:+921234567890">+92 123 456 7890</a></p>
+                    <p><i class="bi bi-envelope-fill"></i> <a href="mailto:info@safecarz.com">info@safecarz.com</a></p>
+                    <p><i class="bi bi-clock-fill"></i> Mon - Sat: 9:00 AM - 8:00 PM</p>
+
+                    <!-- BRAND DISPLAY -->
+                <div class="brand-display mt-4">
+                        <div class="brand-name">SAFE<br>CARZ</div>
+                        <div class="tagline">Protection You Can Trust</div>
+                </div>
+
+            </div>
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+                <p>© 2024 Safe Carz Insurance Limited. All rights reserved. |
+                    <a href="#">Privacy Policy</a> |
+                    <a href="#">Terms of Service</a>
+                </p>
+            </div>
+</div>
+        
+    </footer>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="plans.js"></script>
+</body>
+
+</html>
